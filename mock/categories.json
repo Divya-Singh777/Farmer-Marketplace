@@ -1,0 +1,38 @@
+[
+  {
+    "id": "vegetables",
+    "name": "Fresh Vegetables",
+    "image": "/fresh-vegetables.png",
+    "productCount": 45
+  },
+  {
+    "id": "fruits",
+    "name": "Fruits",
+    "image": "/fresh-fruits.png",
+    "productCount": 32
+  },
+  {
+    "id": "grains",
+    "name": "Grains & Cereals",
+    "image": "/grains-cereals.png",
+    "productCount": 28
+  },
+  {
+    "id": "dairy",
+    "name": "Dairy Products",
+    "image": "/assorted-dairy.png",
+    "productCount": 18
+  },
+  {
+    "id": "herbs",
+    "name": "Herbs & Spices",
+    "image": "/herbs-and-spices.png",
+    "productCount": 24
+  },
+  {
+    "id": "organic",
+    "name": "Organic Produce",
+    "image": "/organic-produce-display.png",
+    "productCount": 36
+  }
+]

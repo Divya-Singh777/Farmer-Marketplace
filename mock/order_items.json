@@ -1,0 +1,18 @@
+[
+  {
+    "id": "oi-1-uuid",
+    "order_id": "order-1-uuid",
+    "product_id": "product-tomato-uuid",
+    "quantity": 2,
+    "price_per_unit": 4.99,
+    "total_price": 9.98
+  },
+  {
+    "id": "oi-2-uuid",
+    "order_id": "order-1-uuid",
+    "product_id": "product-corn-uuid",
+    "quantity": 1,
+    "price_per_unit": 4.99,
+    "total_price": 4.99
+  }
+]
